@@ -1,0 +1,46 @@
+{
+  "criteria": {
+    "deal_types": ["miete", "kauf"],
+    "property_types": ["wohnung", "haus"],
+    "regions": [
+      {
+        "label": "Beispielstadt + 10km",
+        "kleinanzeigen_city_slug": "berlin",
+        "plz_prefixes": ["10", "12"],
+        "radius_km": 10
+      }
+    ],
+    "price_min": 0,
+    "price_max": 2500,
+    "size_min_qm": 50,
+    "size_max_qm": 120,
+    "rooms_min": 2,
+    "rooms_max": 4
+  },
+  "kleinanzeigen": {
+    "enabled": true,
+    "search_urls": [
+      "https://www.kleinanzeigen.de/s-rss/wohnung-mieten/berlin/preis::2500/c203"
+    ]
+  },
+  "email_alerts": {
+    "enabled": true,
+    "imap_host": "imap.gmail.com",
+    "imap_port": 993,
+    "sender_filters": [
+      "no-reply@immobilienscout24.de",
+      "benachrichtigungen@immowelt.de"
+    ],
+    "lookback_hours": 26
+  },
+  "ai_evaluation": {
+    "enabled": true,
+    "model": "deepseek-chat",
+    "comparable_listings_count": 8
+  },
+  "notification": {
+    "recipient_email": "REPLACE_WITH_YOUR_EMAIL",
+    "sender_email": "REPLACE_WITH_YOUR_GMAIL",
+    "subject_prefix": "🏠 Neue Immobilien-Treffer"
+  }
+}
